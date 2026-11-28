@@ -1,0 +1,12 @@
+{
+  "name": "FrameCast Studio",
+  "description": "Estudio profesional de grabación de pantalla, cámara con máscaras geométricas y polígonos personalizables, mezclador de audio y exportación multiformato.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
